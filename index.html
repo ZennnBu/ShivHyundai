@@ -46,6 +46,41 @@ body{overflow-x:hidden}
 @keyframes heroPhotoIn{from{opacity:.45;transform:scale(1.055)}to{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
+
+/* Signature showroom: editorial Hyundai-inspired look and immersive model bay */
+:root{--espresso:#24170f;--copper:#9b7050;--champagne:#d7b99a;--paper:#f7f2eb}
+body{background:var(--paper)}
+.top{background:rgba(250,247,242,.94);border-bottom-color:#d8c8b8}
+.brand{letter-spacing:1.2px}.brand small{font-family:'Cousine',monospace;letter-spacing:2px}
+.links a{position:relative;padding:8px 0}.links a:after{content:'';position:absolute;left:0;right:100%;bottom:1px;height:1px;background:var(--copper);transition:right .3s}.links a:hover:after{right:0}
+.hero{position:relative;display:block;min-height:620px;isolation:isolate;background:var(--espresso);overflow:hidden}
+.heroPhoto{position:absolute;inset:0;min-height:620px;z-index:-2}.heroPhoto img{min-height:620px;object-position:center 55%;filter:brightness(.67) saturate(.82)}
+.heroPhoto:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,17,11,.9),rgba(26,17,11,.58) 43%,rgba(26,17,11,.08)),linear-gradient(0deg,rgba(26,17,11,.48),transparent 50%)}
+.heroText{padding:clamp(90px,12vw,160px) max(7vw,24px) 70px;max-width:850px;color:#fff7ee}
+.heroText .eyebrow{color:#e0bd9b}.heroText h1{color:#fffaf5;font-size:clamp(54px,8.5vw,112px);letter-spacing:-.065em;line-height:.88;margin:24px 0}
+.heroText .tag{color:#e8d3bd;font-size:clamp(20px,2.5vw,30px);font-weight:400;letter-spacing:.02em}.heroText .sub{color:#f1e3d5;max-width:470px;font-size:15px}
+.heroText .btn{background:#e5c6a6;color:#2b1b11;border-radius:3px;letter-spacing:.06em;text-transform:uppercase;font-size:11px;padding:16px 23px}.heroText .btn:hover{background:#fff0df}
+.address{background:#fff9f0e8;border:0;border-radius:3px;color:#3d291c;font-family:'Cousine',monospace;font-size:10px;line-height:1.6}
+.section{padding-top:82px;padding-bottom:82px}.heading{text-transform:uppercase;letter-spacing:.04em;font-size:clamp(28px,4vw,42px)}.lead{font-family:'Cousine',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.cars{gap:18px}.car{border:1px solid #e4d8ca;border-radius:4px;background:#fffdfa}.car:hover{border-color:#a98360;transform:translateY(-8px)}
+.car>div:first-child{height:170px!important;background:linear-gradient(145deg,#f1e8dd,#d8c5b2)!important;color:#6b4a32!important;letter-spacing:.18em;font-family:'Cousine',monospace;font-size:12px!important}
+.car h3{font-size:21px;letter-spacing:-.03em}.car>span{border-radius:2px!important;letter-spacing:.07em}
+#comparePanel{border-radius:4px!important;background:#f1e7dc!important;border-color:#ddc8b3!important}
+.viewer{grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:0;background:var(--espresso);border:0;border-radius:5px;padding:10px;color:#fff5e9;box-shadow:0 24px 70px #39271924}
+.viewerVisual{border-radius:3px;background:#140f0b;min-height:440px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.viewerVisual iframe{min-height:440px!important;border-radius:3px!important}
+.viewerInfo{padding:clamp(22px,4vw,44px);color:#fff5e9}.viewerInfo .eyebrow{color:#d5ae89}
+.viewerInfo h3{font-size:clamp(30px,4vw,48px);letter-spacing:-.05em;color:#fff9f2}
+.viewerInfo label{display:block;font-family:'Cousine',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#cdb49d;margin-bottom:9px}
+.viewerInfo .select{background:#332217;color:#fff5e9;border-color:#79583d;border-radius:3px}
+.tabs{border-bottom:1px solid #62452f;padding-bottom:12px}.tab{background:transparent;color:#d7c2ae;border-color:#73543b;border-radius:2px;font-size:11px;text-transform:uppercase;letter-spacing:.07em}.tab.active{background:#d9b896;color:#28190f;border-color:#d9b896}
+.feature{border-color:#60452f;color:#ead8c6;font-size:11px;line-height:1.8;padding:12px 0}
+.viewerInfo .btn{background:#e2c09e;color:#291a10;border-radius:2px;text-transform:uppercase;letter-spacing:.06em;font-size:10px}.viewerInfo .muted{color:#bca58e;line-height:1.7}
+#modelStatus{font-family:'Cousine',monospace;letter-spacing:.08em;text-transform:uppercase}
+.team{border-radius:4px;background:#eee2d5;border-color:#ddc9b6}.name{border-radius:2px;background:#e0cbb6;font-family:'Cousine',monospace;font-size:11px}
+.footer{background:#21150e;border-top:1px solid #735238;padding:42px 22px}
+@media(max-width:760px){.hero{min-height:590px}.heroPhoto,.heroPhoto img{min-height:590px;height:100%}.heroText{padding:110px 24px 55px}.heroText h1{font-size:clamp(58px,16vw,88px)}.heroPhoto:after{background:linear-gradient(90deg,rgba(26,17,11,.78),rgba(26,17,11,.3)),linear-gradient(0deg,rgba(26,17,11,.5),transparent)}.section{padding-top:58px;padding-bottom:58px}.viewer{grid-template-columns:1fr;padding:7px}.viewerVisual,.viewerVisual iframe{min-height:290px!important}.viewerInfo{padding:24px 18px}.links{max-width:65vw}.address{border-radius:2px;max-width:100%}}
+
 </style></head>
 <body>
 <a href="#home" class="skipLink">Skip to main content</a>
@@ -62,7 +97,7 @@ body{overflow-x:hidden}
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
 <select id="compareA" class="select" aria-label="First car to compare"></select><select id="compareB" class="select" aria-label="Second car to compare"></select>
 </div><div style="overflow-x:auto;margin-top:12px"><div id="compareResult" style="min-width:440px;color:#5e4939;font-size:14px" aria-live="polite">Select two different cars to compare.</div></div></div>
-<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">Creta exterior reference model by Nieve5677, Sketchfab, CC BY. Attribution: https://sketchfab.com/3d-models/hyundai-creta-f03d934f58064882ba3dd2d732519410. Other exact model and interior assets are pending verification.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
+<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">THE SHIV HYUNDAI SIGNATURE EXPERIENCE</div><h3>Meet your next Hyundai.</h3><p class="muted" style="margin:-5px 0 22px">Explore available 3D references, switch between exterior and cabin details, and open Hyundai official model pages.</p><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><button id="fullscreenModel" type="button" class="tab" style="margin:0 0 12px">⛶ Expand 3D view</button><p class="muted">Creta exterior reference model by Nieve5677, Sketchfab, CC BY. Attribution: https://sketchfab.com/3d-models/hyundai-creta-f03d934f58064882ba3dd2d732519410. Other exact model and interior assets are pending verification.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
 <div class="team" id="team"><div class="teamGrid"><div><div class="ceoPhoto" style="display:grid;place-items:center;text-align:center;padding:16px;color:#79543D;font-weight:700">CEO PHOTO<br>TO BE ADDED</div><h3 style="font-size:clamp(30px,5vw,48px);margin:14px 0 4px">Raxit Bhimajiyani</h3><p class="muted">Chief Executive Officer</p></div><div class="names"><span class="name">Munaf Mogal</span><span class="name">Kaushik Rathor</span></div></div></div></section></main>
 <footer class="footer" id="contact"><strong>SHIV HYUNDAI</strong><p>Your Journey. Our Passion.</p><a class="muted" style="color:#f5dfca;text-decoration:underline" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Open Map ↗</a></footer>
 <script>
@@ -194,4 +229,5 @@ function showCar(){
 }
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));showCar();}));
 select.addEventListener('change',showCar);showCar();
+document.getElementById('fullscreenModel').addEventListener('click',()=>{const target=stage.querySelector('iframe')||stage;if(target.requestFullscreen){target.requestFullscreen().catch(()=>{});}});
 </script></body></html>
