@@ -75,10 +75,20 @@ function compareCars(){
 }
 compareA.addEventListener('change',compareCars);compareB.addEventListener('change',compareCars);
 const stage=document.getElementById('viewerStage');
+const verifiedModels={
+ 'Creta':{id:'f03d934f58064882ba3dd2d732519410',credit:'Nieve5677 · CC BY'},
+ 'Aura':{id:'6f3b068c58274cd2bbe26ff676b0bdc6',credit:'tonielpro520 · CC BY'},
+ 'Grand i10 Nios':{id:'d6edc956ab774c30a9418bb994136cfa',credit:'Shreyansh Chaurasia · CC BY'},
+ 'Venue':{id:'811c3d49a78b49c7952501ead556e3b9',credit:'Davidson · Sketchfab model'},
+ 'Bayon':{id:'e075522ff7d547e38d0cb4e1279a8782',credit:'SQUIR3D · Sketchfab model'},
+ 'i20':{id:'4c1bdfba5f104a3cb3cb89c9680e11c3',credit:'Ddiaz Design · CC BY-NC-SA'}
+};
+const officialFeatures={"Creta":["Bold SUV exterior styling","Panoramic sunroof and connected technology on selected variants","Advanced safety and driver-assistance equipment varies by variant"],"Aura":["9-inch touchscreen infotainment with wireless Android Auto and Apple CarPlay","Rear AC vents and practical cabin storage","Multiple safety systems; equipment varies by variant"],"Grand i10 Nios":["Hy-CNG Duo dual-cylinder option","Dashcam and black interior with red inserts on VIBE edition","Touchscreen infotainment and connected features vary by variant"],"Venue":["Dual 12.3-inch panoramic displays on select trims","Wireless Android Auto and Apple CarPlay","SmartSense Level 2 ADAS on select trims"],"Bayon":["Compact crossover styling","Model-specific India-market equipment not confirmed; check local availability"],"Alcazar":["6- and 7-seat configurations","Dual-zone automatic climate control","8-way power-adjustable front seats on select variants"],"i20":["26.03 cm HD touchscreen infotainment and navigation","Wireless charging and ambient lighting on select variants","Smart electric sunroof and dashcam on select variants"],"Exter":["Dual-camera dashcam","Wireless Android Auto and Apple CarPlay on select trims","Paddle shifters and electric sunroof on select trims"],"Verna":["Dual 10.25-inch integrated displays","7 airbags and surround-view monitor on select variants","Bose 8-speaker audio and 8-way electric driver seat on select variants"]};
+const genericInteriorId='c5f830a811af4917972de8fa47949de9';
 const content={
 exterior:name=>['Body style: '+details[name].type,'Explore available paint options at Shiv Hyundai showroom','Exact 360° viewer requires a verified model asset'],
 interior:name=>['Explore cabin layout and dashboard','Check seating and infotainment by selected variant','Exact interior 3D viewer requires a verified model asset'],
-features:name=>['Fuel options: '+details[name].fuel,'Transmission options: '+details[name].transmission,'Seating capacity: '+details[name].seats+' seats','Features vary by variant. Confirm exact equipment in the official brochure.']
+features:name=>['Body type: '+details[name].type,'Fuel options: '+details[name].fuel,'Transmission options: '+details[name].transmission,'Seating capacity: '+details[name].seats+' seats',...officialFeatures[name],'Features vary by variant. Confirm exact equipment in the official Hyundai brochure.']
 };
 function renderTab(tab){
  const name=select.value;
@@ -91,14 +101,21 @@ function renderTab(tab){
 }
 function showCar(){
  const name=select.value;document.querySelector('.viewerInfo h3').textContent=name+' Experience';stage.innerHTML='';
- if(name==='Creta'){
-  const frame=document.createElement('iframe');frame.title='Hyundai Creta reference 3D model by Nieve5677';frame.src='https://sketchfab.com/models/f03d934f58064882ba3dd2d732519410/embed?ui_theme=light';frame.allow='autoplay; fullscreen; xr-spatial-tracking';frame.allowFullscreen=true;frame.style='width:100%;height:100%;min-height:310px;border:0;border-radius:18px';stage.appendChild(frame);
-  const credit=document.createElement('p');credit.className='muted';credit.style='padding:8px 12px';credit.textContent='Community reference model · Nieve5677 · CC BY. Not a Hyundai-official configurator.';stage.appendChild(credit);
+ const activeTab=document.querySelector('.tab.active')?.dataset.tab||'exterior';
+ const note=document.createElement('div');note.className='muted';note.style='padding:8px 12px';
+ if(activeTab==='interior'){
+  const frame=document.createElement('iframe');frame.title='Generic car interior 3D reference';frame.src='https://sketchfab.com/models/'+genericInteriorId+'/embed?ui_theme=light';frame.allow='autoplay; fullscreen; xr-spatial-tracking';frame.allowFullscreen=true;frame.style='width:100%;height:100%;min-height:310px;border:0;border-radius:18px';stage.appendChild(frame);
+  note.textContent='Generic car-cabin 3D reference by Gerhald · CC BY. This is not a vehicle-specific Hyundai interior.';
+  stage.appendChild(note);
+ }else if(activeTab==='exterior'&&verifiedModels[name]){
+  const model=verifiedModels[name];const frame=document.createElement('iframe');frame.title='Hyundai '+name+' community 3D reference';frame.src='https://sketchfab.com/models/'+model.id+'/embed?ui_theme=light';frame.allow='autoplay; fullscreen; xr-spatial-tracking';frame.allowFullscreen=true;frame.style='width:100%;height:100%;min-height:310px;border:0;border-radius:18px';stage.appendChild(frame);
+  note.textContent='Community 3D reference · '+model.credit+'. Not a Hyundai-official configurator; model year/trim may differ.';
+  stage.appendChild(note);
  }else{
-  const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';const inner=document.createElement('div');const icon=document.createElement('div');icon.style='font-size:46px';icon.textContent='🚘';const title=document.createElement('strong');title.textContent=name+' · '+details[name].type;const p=document.createElement('p');p.style='font-size:13px;line-height:1.6';p.textContent='Verified interactive 3D model is not yet connected for this vehicle. Browse official model details below.';inner.append(icon,title,p);wrap.append(inner);stage.append(wrap);
+  const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';const inner=document.createElement('div');const icon=document.createElement('div');icon.style='font-size:46px';icon.textContent='🚘';const title=document.createElement('strong');title.textContent=name+' · '+(activeTab==='exterior'?'Exterior 3D model unavailable':'3D view');const p=document.createElement('p');p.style='font-size:13px;line-height:1.6';p.textContent=activeTab==='exterior'?'No verified matching community 3D asset found for this exact model. Open official model details below.':'The generic cabin reference is shown in the Interior tab.';inner.append(icon,title,p);wrap.append(inner);stage.append(wrap);
  }
- renderTab('exterior');
+ renderTab(activeTab);
 }
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>renderTab(b.dataset.tab)));
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{showCar();}));
 select.addEventListener('change',showCar);showCar();
 </script></body></html>
