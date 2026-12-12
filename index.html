@@ -98,6 +98,9 @@ function renderTab(tab){
  if(tab==='features'){
   const link=document.createElement('a');link.className='btn';link.style='margin-top:12px';link.href='https://www.hyundai.com/in/en/find-a-car/'+details[name].slug+'/highlights';link.target='_blank';link.rel='noopener';link.textContent='Official '+name+' Details ↗';box.appendChild(link);
  }
+ if(tab==='interior'){
+  const link=document.createElement('a');link.className='btn';link.style='margin-top:12px';link.href='https://www.hyundai.com/in/en/click-to-buy/request-a-brochure';link.target='_blank';link.rel='noopener';link.textContent='View Official Hyundai Brochure ↗';box.appendChild(link);
+ }
 }
 function showCar(){
  const name=select.value;document.querySelector('.viewerInfo h3').textContent=name+' Experience';stage.innerHTML='';
