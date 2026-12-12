@@ -12,7 +12,7 @@
 <header class="top"><nav class="nav"><a class="brand" href="#">SHIV HYUNDAI<small>YOUR JOURNEY. OUR PASSION.</small></a><div class="links"><a href="#home">Home</a><a href="#cars">Our Cars</a><a href="#experience">3D Experience</a><a href="#team">Our Team</a><a href="#contact">Contact</a></div></nav></header>
 <main id="home"><section class="hero"><div class="heroText"><div class="eyebrow">WELCOME TO</div><h1>SHIV<br>HYUNDAI</h1><div class="tag">Your Journey. Our Passion.</div><p class="sub">Discover the Hyundai range and experience thoughtful service, comfort and innovation.</p><a class="btn" href="#cars">Explore Our Cars&nbsp; →</a><div><a class="address" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">⌖ &nbsp;MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Get Directions ↗</a></div></div></section>
 <section class="section" id="cars"><h2 class="heading">EXPLORE OUR CARS</h2><p class="lead">Find the Hyundai that fits your journey</p><div class="cars" id="carGrid"></div>
-<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">3D exterior and interior models are being added only after the exact vehicle model and usage permission are verified. This preview will not show unrelated models as if they were the selected car.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
+<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">Creta exterior reference model by Nieve5677, Sketchfab, CC BY. Attribution: https://sketchfab.com/3d-models/hyundai-creta-f03d934f58064882ba3dd2d732519410. Other exact model and interior assets are pending verification.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
 <div class="team" id="team"><h2 class="heading">MEET OUR TEAM</h2><div class="teamGrid"><div><div class="ceoPhoto" style="display:grid;place-items:center;text-align:center;padding:16px;color:#79543D;font-weight:700">CEO PHOTO<br>TO BE ADDED</div><h3 style="font-size:clamp(30px,5vw,48px);margin:14px 0 4px">Raxit Bhimajiyani</h3><p class="muted">CEO</p></div><div class="names"><span class="name">Munaf Mogal</span><span class="name">Kaushik Rathor</span></div></div></div></section></main>
 <footer class="footer" id="contact"><strong>SHIV HYUNDAI</strong><p>Your Journey. Our Passion.</p><a class="muted" style="color:#f5dfca;text-decoration:underline" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Open Map ↗</a></footer>
 <script>
@@ -57,12 +57,24 @@ function showCar(){
  const name=select.value;
  document.querySelector('.viewerInfo h3').textContent=name+' Experience';
  stage.innerHTML='';
- const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';
- const inner=document.createElement('div');
- const icon=document.createElement('div');icon.style='font-size:46px';icon.textContent='🚘';
- const title=document.createElement('strong');title.textContent=name+' · '+details[name].type;
- const p=document.createElement('p');p.style='font-size:13px;line-height:1.6';p.textContent='Verified interactive 3D exterior/interior model is not yet connected for this vehicle. Browse official brochure and variant details below.';
- inner.append(icon,title,p);wrap.append(inner);stage.append(wrap);
+ if(name==='Creta'){
+  const frame=document.createElement('iframe');
+  frame.title='Hyundai Creta reference 3D model by Nieve5677';
+  frame.src='https://sketchfab.com/models/f03d934f58064882ba3dd2d732519410/embed?ui_theme=light';
+  frame.allow='autoplay; fullscreen; xr-spatial-tracking';
+  frame.allowFullscreen=true;
+  frame.style='width:100%;height:100%;min-height:310px;border:0;border-radius:18px';
+  stage.appendChild(frame);
+  const credit=document.createElement('p');credit.className='muted';credit.style='padding:8px 12px';credit.textContent='Community reference model · Nieve5677 · CC BY. Not a Hyundai-official configurator.';
+  stage.appendChild(credit);
+ }else{
+  const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';
+  const inner=document.createElement('div');
+  const icon=document.createElement('div');icon.style='font-size:46px';icon.textContent='🚘';
+  const title=document.createElement('strong');title.textContent=name+' · '+details[name].type;
+  const p=document.createElement('p');p.style='font-size:13px;line-height:1.6';p.textContent='Verified interactive 3D model is not yet connected for this vehicle. Browse official brochure and variant details below.';
+  inner.append(icon,title,p);wrap.append(inner);stage.append(wrap);
+ }
  renderTab('exterior');
 }
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>renderTab(b.dataset.tab)));
