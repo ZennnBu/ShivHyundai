@@ -12,16 +12,61 @@
 <header class="top"><nav class="nav"><a class="brand" href="#">SHIV HYUNDAI<small>YOUR JOURNEY. OUR PASSION.</small></a><div class="links"><a href="#home">Home</a><a href="#cars">Our Cars</a><a href="#experience">3D Experience</a><a href="#team">Our Team</a><a href="#contact">Contact</a></div></nav></header>
 <main id="home"><section class="hero"><div class="heroText"><div class="eyebrow">WELCOME TO</div><h1>SHIV<br>HYUNDAI</h1><div class="tag">Your Journey. Our Passion.</div><p class="sub">Discover the Hyundai range and experience thoughtful service, comfort and innovation.</p><a class="btn" href="#cars">Explore Our Cars&nbsp; →</a><div><span class="address">⌖ &nbsp;MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004</span></div></div></section>
 <section class="section" id="cars"><h2 class="heading">EXPLORE OUR CARS</h2><p class="lead">Find the Hyundai that fits your journey</p><div class="cars" id="carGrid"></div>
-<div class="viewer" id="experience"><div class="viewerVisual"><img id="carVisual" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Selected car preview"></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">Interactive 3D rotation and model-specific interior views require verified 3D model assets; these will be added in the next stage.</p></div></div>
+<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">3D model credit: 2020 Hyundai Grand i10 NIOS by Shreyansh Chaurasia, CC Attribution. Other model-specific 3D assets are pending verification and permission.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
 <div class="team" id="team"><h2 class="heading">MEET OUR TEAM</h2><div class="teamGrid"><div><img class="ceoPhoto" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80" alt="CEO portrait placeholder"><h3 style="font-size:clamp(30px,5vw,48px);margin:14px 0 4px">Raxit Bhimajiyani</h3><p class="muted">CEO</p></div><div class="names"><span class="name">Munaf Mogal</span><span class="name">Kaushik Rathor</span></div></div></div></section></main>
 <footer class="footer" id="contact"><strong>SHIV HYUNDAI</strong><p>Your Journey. Our Passion.</p><span class="muted">MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004</span></footer>
 <script>
 const cars=['Creta','Aura','Grand i10 Nios','Venue','Bayon','Alcazar','i20','Exter','Verna'];
-const generic='https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80';
 const grid=document.getElementById('carGrid'),select=document.getElementById('carSelect');
-cars.forEach((name,i)=>{const card=document.createElement('article');card.className='car';card.innerHTML='<img src="'+generic+'" alt="'+name+' preview"><h3>'+name+'</h3>';grid.appendChild(card);const opt=document.createElement('option');opt.value=name;opt.textContent=name;select.appendChild(opt)});
-const content={exterior:['Exterior styling overview','Body design and colour options','360° interactive model will be connected when the verified 3D asset is available'],interior:['Cabin and dashboard overview','Seat and infotainment layout','Interior 3D model will be connected when the verified asset is available'],features:['Feature highlights','Comfort, safety and technology information','Model-specific specifications will be added after verification']};
-function renderTab(tab){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));document.getElementById('tabContent').innerHTML=content[tab].map(x=>'<div class="feature">'+x+'</div>').join('')}
+const carImages={
+'Creta':'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80',
+'Aura':'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80',
+'Grand i10 Nios':'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80',
+'Venue':'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80',
+'Bayon':'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80',
+'Alcazar':'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80',
+'i20':'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80',
+'Exter':'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80',
+'Verna':'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80'
+};
+cars.forEach(name=>{
+ const card=document.createElement('article');card.className='car';
+ const img=document.createElement('img');img.src=carImages[name];img.alt=name+' representative car image';img.loading='lazy';
+ const h=document.createElement('h3');h.textContent=name;
+ card.append(img,h);grid.appendChild(card);
+ const opt=document.createElement('option');opt.value=name;opt.textContent=name;select.appendChild(opt);
+});
+const content={
+exterior:['Exterior design and body styling','Explore available paint colours at the showroom','360° model view appears when a verified model is available'],
+interior:['Cabin and dashboard overview','Seats, controls and infotainment layout','Interior model view appears when a verified asset is available'],
+features:['Safety, comfort and technology highlights','Check exact variant-wise equipment in the official brochure','Ask the Shiv Hyundai team to confirm current variant availability']
+};
+function renderTab(tab){
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
+ const box=document.getElementById('tabContent');box.innerHTML='';
+ content[tab].forEach(line=>{const div=document.createElement('div');div.className='feature';div.textContent=line;box.appendChild(div)});
+}
+function showCar(){
+ const name=select.value,stage=document.getElementById('viewerStage');
+ document.querySelector('.viewerInfo h3').textContent=name+' Experience';
+ stage.innerHTML='';
+ if(name==='Grand i10 Nios'){
+  const frame=document.createElement('iframe');
+  frame.title='Interactive 3D model of Hyundai Grand i10 NIOS';
+  frame.src='https://sketchfab.com/models/d6edc956ab774c30a9418bb994136cfa/embed?autostart=1&ui_theme=light';
+  frame.allow='autoplay; fullscreen; xr-spatial-tracking';
+  frame.allowFullscreen=true;
+  frame.style='width:100%;height:100%;min-height:310px;border:0;border-radius:18px';
+  stage.appendChild(frame);
+  document.getElementById('modelStatus')?.remove();
+ } else {
+  const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';
+  wrap.innerHTML='<div><div style="font-size:46px">🚘</div><strong>3D model coming for '+name+'</strong><p style="font-size:13px;line-height:1.6">This car is in the catalogue. Its exact interactive exterior/interior model will be added after a suitable licensed asset is verified.</p></div>';
+  stage.appendChild(wrap);
+ }
+ renderTab('exterior');
+}
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>renderTab(b.dataset.tab)));
-select.addEventListener('change',()=>{document.querySelector('.viewerInfo h3').textContent=select.value+' Experience';document.getElementById('carVisual').alt=select.value+' preview';renderTab('exterior')});
+select.addEventListener('change',showCar);
+showCar();
 </script></body></html>
