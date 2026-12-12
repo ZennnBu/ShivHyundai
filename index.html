@@ -12,8 +12,8 @@
 :root{--ink:#382316;--brown:#68432c;--brown2:#8b6246;--cream:#f5eee6;--sand:#e9d9c9;--white:#fffdf9}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}button,select{font:inherit}.skipLink{position:absolute;left:-9999px;top:8px;background:#382316;color:white;padding:10px 14px;border-radius:8px;z-index:30}.skipLink:focus{left:12px}.top{position:sticky;top:0;z-index:10;background:#fffdf9ed;backdrop-filter:blur(12px);border-bottom:1px solid #e5d6c7}.nav{max-width:1240px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:24px;font-weight:900;letter-spacing:-1px}.brand small{display:block;font-size:9px;letter-spacing:4px;color:var(--brown2)}.links{display:flex;gap:24px;font-size:13px;font-weight:700}.links a:hover{color:var(--brown2)}.hero{min-height:490px;display:grid;grid-template-columns:43% 57%;background:linear-gradient(120deg,#f5eee6,#e7d7c7)}.heroPhoto{min-height:490px;position:relative;overflow:hidden;background:#d9c4b1}.heroPhoto img{display:block;width:100%;height:100%;min-height:490px;position:absolute;inset:0;object-fit:cover;object-position:center}.heroPhoto:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#f5eee622,transparent 35%);pointer-events:none}.heroText{padding:90px 7vw 45px;max-width:700px}.eyebrow{font-size:12px;letter-spacing:5px;font-weight:800;color:var(--brown2)}h1{font-size:clamp(42px,6vw,76px);line-height:.98;margin:18px 0;color:var(--ink)}.tag{font-size:clamp(18px,2.3vw,27px);font-style:italic;font-weight:700}.sub{line-height:1.7;color:#705b4b;max-width:420px}.btn{display:inline-block;background:var(--brown);color:white;padding:14px 22px;border-radius:30px;font-weight:800;margin-top:18px;border:0;cursor:pointer}.address{margin-top:22px;background:#fffdf9d9;border:1px solid #d9c4b0;padding:12px 16px;border-radius:30px;display:inline-block;font-size:13px}.section{max-width:1240px;margin:0 auto;padding:58px 22px}.heading{text-align:center;font-size:30px;margin:0 0 8px}.lead{text-align:center;color:#806b5a;margin:0 0 28px}.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .catalogTools input:focus,.catalogTools select:focus,.select:focus{outline:2px solid #8b6246;outline-offset:2px}
-.car[hidden]{display:none}.car{background:var(--white);border:1px solid #e2cfbd;border-radius:18px;overflow:hidden;transition:.2s}.car:hover{transform:translateY(-4px);box-shadow:0 12px 30px #50351c18}.car img{width:100%;height:155px;object-fit:cover;background:#e9dfd5}.car h3{padding:0 16px 15px;margin:10px 0 0}.viewer{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;background:#ead9c8;border:1px solid #d7bda5;border-radius:24px;padding:22px;margin-top:38px}.viewerVisual{border-radius:18px;overflow:hidden;min-height:310px;background:#d5c4b2;position:relative}.viewerVisual img{width:100%;height:100%;min-height:310px;object-fit:cover}.viewerInfo{padding:12px}.viewerInfo h3{font-size:30px;margin:0 0 16px}.select{width:100%;padding:13px;border-radius:12px;border:1px solid #c9ad94;background:#fffdf9;color:var(--ink);font-weight:700}.tabs{display:flex;gap:8px;margin:18px 0}.tab{border:1px solid #c7aa90;background:#f9f2eb;padding:10px 15px;border-radius:10px;font-weight:700;cursor:pointer}.tab.active{background:var(--brown);color:white}.feature{padding:9px 0;border-bottom:1px solid #d5bda8;color:#5e4939}.team{background:#fffaf4;border:1px solid #e2d1c0;border-radius:22px;padding:30px;margin-top:34px}.teamGrid{display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:center}.ceoPhoto{width:150px;height:170px;border-radius:16px;background:#e7d9cc;object-fit:cover}.names{display:flex;flex-wrap:wrap;gap:10px}.name{background:#efe2d5;border-radius:10px;padding:12px 18px;font-weight:700}.footer{background:#3b2619;color:#fff5eb;padding:28px;text-align:center;margin-top:45px}.muted{font-size:12px;color:#a78d78}
-@media(max-width:760px){.catalogTools{grid-template-columns:1fr!important}.catalogTools select{width:100%!important}.links{gap:12px;overflow:auto;font-size:11px}.brand{font-size:18px}.hero{grid-template-columns:1fr;min-height:0;background:linear-gradient(160deg,#f5eee6,#e7d7c7)}.heroText{padding:65px 24px 25px}.heroPhoto{min-height:270px}.heroPhoto img{min-height:270px;position:relative;height:270px}.section{padding:42px 16px}.cars{grid-template-columns:repeat(2,1fr);gap:10px}.car img{height:110px}.viewer{grid-template-columns:1fr;padding:12px}.viewerVisual,.viewerVisual img{min-height:220px}.teamGrid{grid-template-columns:1fr;text-align:center}.ceoPhoto{margin:auto}.names{justify-content:center}.heading{font-size:25px}}
+.car[hidden]{display:none}.car{background:var(--white);border:1px solid #e2cfbd;border-radius:18px;overflow:hidden;transition:.2s}.car:hover{transform:translateY(-4px);box-shadow:0 12px 30px #50351c18}.car img{width:100%;height:155px;object-fit:contain;background:#f0e8df;padding:10px}.carImage{display:block;width:100%;height:155px;object-fit:contain;background:#f0e8df;padding:10px}.car h3{padding:0 16px 15px;margin:10px 0 0}.viewer{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;background:#ead9c8;border:1px solid #d7bda5;border-radius:24px;padding:22px;margin-top:38px}.viewerVisual{border-radius:18px;overflow:hidden;min-height:310px;background:#d5c4b2;position:relative}.viewerVisual img{width:100%;height:100%;min-height:310px;object-fit:cover}.viewerInfo{padding:12px}.viewerInfo h3{font-size:30px;margin:0 0 16px}.select{width:100%;padding:13px;border-radius:12px;border:1px solid #c9ad94;background:#fffdf9;color:var(--ink);font-weight:700}.tabs{display:flex;gap:8px;margin:18px 0}.tab{border:1px solid #c7aa90;background:#f9f2eb;padding:10px 15px;border-radius:10px;font-weight:700;cursor:pointer}.tab.active{background:var(--brown);color:white}.feature{padding:9px 0;border-bottom:1px solid #d5bda8;color:#5e4939}.team{background:#fffaf4;border:1px solid #e2d1c0;border-radius:22px;padding:30px;margin-top:34px}.teamGrid{display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:center}.ceoPhoto{width:150px;height:170px;border-radius:16px;background:#e7d9cc;object-fit:cover}.names{display:flex;flex-wrap:wrap;gap:10px}.name{background:#efe2d5;border-radius:10px;padding:12px 18px;font-weight:700}.footer{background:#3b2619;color:#fff5eb;padding:28px;text-align:center;margin-top:45px}.muted{font-size:12px;color:#a78d78}
+@media(max-width:760px){.catalogTools{grid-template-columns:1fr!important}.catalogTools select{width:100%!important}.links{gap:12px;overflow:auto;font-size:11px}.brand{font-size:18px}.hero{grid-template-columns:1fr;min-height:0;background:linear-gradient(160deg,#f5eee6,#e7d7c7)}.heroText{padding:65px 24px 25px}.heroPhoto{min-height:270px}.heroPhoto img{min-height:270px;position:relative;height:270px}.section{padding:42px 16px}.cars{grid-template-columns:repeat(2,1fr);gap:10px}.car img{height:125px}.carImage{height:125px}.viewer{grid-template-columns:1fr;padding:12px}.viewerVisual,.viewerVisual img{min-height:220px}.teamGrid{grid-template-columns:1fr;text-align:center}.ceoPhoto{margin:auto}.names{justify-content:center}.heading{font-size:25px}}
 
 /* Premium motion + selective Cousine accents */
 :root{--ease-premium:cubic-bezier(.2,.75,.25,1)}
@@ -86,10 +86,10 @@ body{background:var(--paper)}
 <a href="#home" class="skipLink">Skip to main content</a>
 <header class="top"><nav class="nav"><a class="brand" href="#">SHIV HYUNDAI<small>YOUR JOURNEY. OUR PASSION.</small></a><div class="links"><a href="#home">Home</a><a href="#cars">Our Cars</a><a href="#experience">3D Experience</a><a href="#team">Our Team</a><a href="#contact">Contact</a></div></nav></header>
 <main id="home"><section class="hero"><div class="heroText"><div class="eyebrow">WELCOME TO</div><h1>SHIV<br>HYUNDAI</h1><div class="tag">Your Journey. Our Passion.</div><p class="sub">Discover the Hyundai range and experience thoughtful service, comfort and innovation.</p><a class="btn" href="#cars">Explore Our Cars&nbsp; →</a><div><a class="address" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">⌖ &nbsp;MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Get Directions ↗</a></div></div><div class="heroPhoto"><img src="images/shiv-hyundai-showroom.jpg" alt="Shiv Hyundai Rajkot showroom exterior and new car delivery area" fetchpriority="high"></div></section>
-<section class="section" id="cars"><h2 class="heading">EXPLORE OUR CARS</h2><p class="lead">Find the Hyundai that fits your journey</p>
+<section class="section" id="cars"><h2 class="heading">EXPLORE OUR CARS</h2><p class="lead">2026 INDIA MODEL RANGE · OFFICIAL HYUNDAI LINE-UP</p><p class="muted" style="text-align:center;margin:-18px 0 24px">Images, model names and indicative starting prices sourced from Hyundai Motor India. Prices are ex-showroom and may change.</p>
 <div class="catalogTools" style="display:grid;grid-template-columns:1fr auto;gap:12px;margin:0 0 18px">
 <input id="carSearch" type="search" placeholder="Search a Hyundai car..." aria-label="Search cars" style="min-width:0;padding:13px 15px;border:1px solid #c9ad94;border-radius:12px;background:#fffdf9;color:#382316">
-<select id="categoryFilter" class="select" style="width:auto;min-width:145px"><option value="All">All categories</option><option value="SUV">SUV</option><option value="Sedan">Sedan</option><option value="Hatchback">Hatchback</option></select>
+<select id="categoryFilter" class="select" style="width:auto;min-width:145px"><option value="All">All categories</option><option value="SUV">SUV</option><option value="Sedan">Sedan</option><option value="Hatchback">Hatchback</option><option value="Electric">Electric</option></select>
 </div>
 <div class="cars" id="carGrid"></div>
 <div id="comparePanel" style="margin-top:22px;padding:20px;background:#fffaf4;border:1px solid #e2d1c0;border-radius:18px">
@@ -101,7 +101,7 @@ body{background:var(--paper)}
 <div class="team" id="team"><div class="teamGrid"><div><div class="ceoPhoto" style="display:grid;place-items:center;text-align:center;padding:16px;color:#79543D;font-weight:700">CEO PHOTO<br>TO BE ADDED</div><h3 style="font-size:clamp(30px,5vw,48px);margin:14px 0 4px">Raxit Bhimajiyani</h3><p class="muted">Chief Executive Officer</p></div><div class="names"><span class="name">Munaf Mogal</span><span class="name">Kaushik Rathor</span></div></div></div></section></main>
 <footer class="footer" id="contact"><strong>SHIV HYUNDAI</strong><p>Your Journey. Our Passion.</p><a class="muted" style="color:#f5dfca;text-decoration:underline" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Open Map ↗</a></footer>
 <script>
-const cars=['Creta','Aura','Grand i10 Nios','Venue','Bayon','Alcazar','i20','Exter','Verna'];
+const cars=['Bayon','Exter','Venue','Venue N Line','Creta','Alcazar','Creta N Line','Verna','Aura','Grand i10 Nios','i20','i20 N Line','IONIQ 5','Creta Electric'];
 
 /* Scroll reveal: lightweight, mobile-friendly and reduced-motion aware. */
 document.documentElement.classList.add('motion-ready');
@@ -117,47 +117,34 @@ const siteHeader=document.querySelector('.top');
 window.addEventListener('scroll',()=>siteHeader.classList.toggle('scrolled',window.scrollY>12),{passive:true});
 
 const details={
-'Creta':{type:'SUV',fuel:'Petrol / Diesel',transmission:'Manual / Automatic / IVT / DCT',seats:'5',slug:'creta'},
-'Aura':{type:'Sedan',fuel:'Petrol / CNG',transmission:'Manual / Automatic',seats:'5',slug:'aura'},
-'Grand i10 Nios':{type:'Hatchback',fuel:'Petrol / CNG',transmission:'Manual / Automatic',seats:'5',slug:'grand-i10-nios'},
-'Venue':{type:'SUV',fuel:'Petrol / Diesel',transmission:'Manual / Automatic / DCT',seats:'5',slug:'venue'},
-'Bayon':{type:'SUV',fuel:'Petrol',transmission:'Manual / IVT',seats:'5',slug:'bayon'},
-'Alcazar':{type:'SUV',fuel:'Petrol / Diesel',transmission:'Manual / Automatic / DCT',seats:'6 / 7',slug:'alcazar'},
-'i20':{type:'Hatchback',fuel:'Petrol',transmission:'Manual / IVT',seats:'5',slug:'i20'},
-'Exter':{type:'SUV',fuel:'Petrol / CNG',transmission:'Manual / AMT',seats:'5',slug:'exter'},
-'Verna':{type:'Sedan',fuel:'Petrol',transmission:'Manual / IVT / DCT',seats:'5',slug:'verna'}
+'Bayon':{type:'SUV',fuel:'Petrol',engine:'1.5L MPi petrol',transmission:'6-speed manual / iVT',seats:'5',price:'₹9.99 lakh*',slug:'bayon',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-bayon.png'},
+'Exter':{type:'SUV',fuel:'Petrol / CNG',engine:'1.2L Kappa petrol / CNG',transmission:'5-speed manual / Smart Auto AMT',seats:'5',price:'₹5.80 lakh*',slug:'exter',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/homemodel-exter.png'},
+'Venue':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.2L petrol / 1.0L turbo GDi / 1.5L diesel',transmission:'Manual / AT / DCT',seats:'5',price:'₹7.99 lakh*',slug:'venue',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-venue.png'},
+'Venue N Line':{type:'SUV',fuel:'Petrol',engine:'1.0L turbo GDi petrol',transmission:'Manual / DCT',seats:'5',price:'₹10.68 lakh*',slug:'venue-n-line',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-venue-nline.png'},
+'Creta':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.5L MPi / 1.5L turbo GDi / 1.5L diesel',transmission:'Manual / IVT / DCT',seats:'5',price:'₹10.95 lakh*',slug:'creta',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta.png'},
+'Alcazar':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.5L turbo GDi / 1.5L diesel',transmission:'6MT / 7DCT / 6AT',seats:'6 / 7',price:'₹14.52 lakh*',slug:'alcazar',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-alcazar.png'},
+'Creta N Line':{type:'SUV',fuel:'Petrol',engine:'1.5L turbo GDi petrol',transmission:'6-speed manual / 7-speed DCT',seats:'5',price:'₹19.03 lakh*',slug:'creta-n-line',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta-nline.png'},
+'Verna':{type:'Sedan',fuel:'Petrol',engine:'1.5L MPi / 1.5L turbo GDi petrol',transmission:'6MT / IVT / 7DCT',seats:'5',price:'₹10.99 lakh*',slug:'verna',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/home-model-verna.png'},
+'Aura':{type:'Sedan',fuel:'Petrol / CNG',engine:'1.2L Kappa petrol / CNG',transmission:'5-speed manual / Smart Auto AMT',seats:'5',price:'₹5.99 lakh*',slug:'aura',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-aura.png'},
+'Grand i10 Nios':{type:'Hatchback',fuel:'Petrol / CNG',engine:'1.2L Kappa petrol / CNG',transmission:'5-speed manual / Smart Auto AMT',seats:'5',price:'₹5.59 lakh*',slug:'grand-i10-nios',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-nios.png'},
+'i20':{type:'Hatchback',fuel:'Petrol',engine:'1.2L Kappa petrol',transmission:'5-speed manual / IVT',seats:'5',price:'₹5.99 lakh*',slug:'i20',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-i20.png'},
+'i20 N Line':{type:'Hatchback',fuel:'Petrol',engine:'1.0L turbo GDi petrol',transmission:'6-speed manual / 7DCT',seats:'5',price:'₹9.37 lakh*',slug:'i20-n-line',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-i20-nline.png'},
+'IONIQ 5':{type:'Electric',fuel:'Electric',engine:'Permanent magnet synchronous motor',transmission:'Single-speed reduction gear',seats:'5',price:'₹55.70 lakh*',slug:'ioniq-5',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-ioniq5.jpg'},
+'Creta Electric':{type:'Electric',fuel:'Electric',engine:'Interior permanent magnet synchronous motor',transmission:'Single-speed reduction gear',seats:'5',price:'₹18.02 lakh*',slug:'creta-electric',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta-electric.jpg'}
 };
-const officialInterior={
- 'Creta':'https://www.hyundai.com/in/en/find-a-car/creta/interior',
- 'Aura':'https://www.hyundai.com/in/en/find-a-car/aura/interior',
- 'Grand i10 Nios':'https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/interior',
- 'Venue':'https://www.hyundai.com/in/en/find-a-car/venue/interior',
- 'Bayon':'https://www.hyundai.com/in/en/find-a-car/bayon/interior',
- 'Alcazar':'https://www.hyundai.com/in/en/find-a-car/alcazar/interior',
- 'i20':'https://www.hyundai.com/in/en/find-a-car/i20/interior',
- 'Exter':'https://www.hyundai.com/in/en/find-a-car/exter/interior',
- 'Verna':'https://www.hyundai.com/in/en/find-a-car/verna/interior'
-};
-const officialExterior={
- 'Creta':'https://www.hyundai.com/in/en/find-a-car/creta/exterior',
- 'Aura':'https://www.hyundai.com/in/en/find-a-car/aura/exterior',
- 'Grand i10 Nios':'https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior',
- 'Venue':'https://www.hyundai.com/in/en/find-a-car/venue/exterior',
- 'Bayon':'https://www.hyundai.com/in/en/find-a-car/bayon/exterior',
- 'Alcazar':'https://www.hyundai.com/in/en/find-a-car/alcazar/exterior',
- 'i20':'https://www.hyundai.com/in/en/find-a-car/i20/exterior',
- 'Exter':'https://www.hyundai.com/in/en/find-a-car/exter/exterior',
- 'Verna':'https://www.hyundai.com/in/en/find-a-car/verna/exterior'
-};
+const officialInterior=Object.fromEntries(cars.map(name=>[name,'https://www.hyundai.com/in/en/find-a-car/'+details[name].slug+'/interior']));
+const officialExterior=Object.fromEntries(cars.map(name=>[name,'https://www.hyundai.com/in/en/find-a-car/'+details[name].slug+'/exterior']));
 const grid=document.getElementById('carGrid'),select=document.getElementById('carSelect');
 const compareA=document.getElementById('compareA'),compareB=document.getElementById('compareB');
 cars.forEach(name=>{
  const card=document.createElement('article');card.className='car';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label','Explore '+name);
- const placeholder=document.createElement('div');placeholder.style='height:125px;display:grid;place-items:center;background:linear-gradient(135deg,#eee3d8,#d9c4b1);color:#79543D;font-size:25px;font-weight:800';placeholder.textContent='SHIV HYUNDAI';
+ const image=document.createElement('img');image.className='carImage';image.src=details[name].image;image.alt='Hyundai '+name+' official model image';image.loading='lazy';image.onerror=()=>{image.style.display='none';};
  const h=document.createElement('h3');h.textContent=name;
- const view=document.createElement('span');view.style='display:inline-block;margin:0 16px 8px;padding:4px 8px;border-radius:20px;background:#f0e5da;color:#79543D;font-size:10px;font-weight:700';view.textContent='EXPLORE MODEL';
- const meta=document.createElement('p');meta.style='padding:0 16px 14px;margin:0;color:#806b5a;font-size:12px';meta.textContent=details[name].type+' · '+details[name].fuel+' · '+details[name].seats+' seats';
- card.append(placeholder,h,view,meta);card.addEventListener('click',()=>{select.value=name;showCar();document.getElementById('experience').scrollIntoView({behavior:'smooth'})});card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select.value=name;showCar()}});
+ const view=document.createElement('span');view.style='display:inline-block;margin:0 16px 8px;padding:4px 8px;border-radius:2px;background:#f0e5da;color:#79543D;font-size:10px;font-weight:700';view.textContent='CURRENT INDIA LINE-UP';
+ const meta=document.createElement('p');meta.style='padding:0 16px 6px;margin:0;color:#806b5a;font-size:12px';meta.textContent=details[name].type+' · '+details[name].fuel+' · '+details[name].seats+' seats';
+ const engine=document.createElement('p');engine.style='padding:0 16px 7px;margin:0;color:#806b5a;font-size:11px;line-height:1.5';engine.textContent=details[name].engine+' · '+details[name].transmission;
+ const price=document.createElement('p');price.style='padding:0 16px 16px;margin:0;color:#68432c;font-family:Cousine,monospace;font-weight:700;font-size:12px';price.textContent='FROM '+details[name].price;
+ card.append(image,h,view,meta,engine,price);card.addEventListener('click',()=>{select.value=name;showCar();document.getElementById('experience').scrollIntoView({behavior:'smooth'})});card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select.value=name;showCar()}});
  grid.appendChild(card);
  const opt=document.createElement('option');opt.value=name;opt.textContent=name;select.appendChild(opt);
  [compareA,compareB].forEach(s=>{const o=document.createElement('option');o.value=name;o.textContent=name;s.appendChild(o)});
@@ -169,10 +156,12 @@ function filterCars(){
 }
 document.getElementById('carSearch').addEventListener('input',filterCars);
 document.getElementById('categoryFilter').addEventListener('change',filterCars);
+// Display prices as indicative official starting prices; confirm live dealer quote.
+
 function compareCars(){
  const a=compareA.value,b=compareB.value,box=document.getElementById('compareResult');
  if(!a||!b||a===b){box.textContent='Select two different cars to compare.';return}
- const rows=[['Body type','type'],['Fuel options','fuel'],['Transmission','transmission'],['Seating','seats']];
+ const rows=[['Body type','type'],['Engine / motor','engine'],['Fuel','fuel'],['Transmission','transmission'],['Seating','seats'],['Starting price','price']];
  box.replaceChildren();
  const header=document.createElement('div');header.style='display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;font-weight:700;padding-bottom:8px';
  ['Detail',a,b].forEach(label=>{const cell=document.createElement('span');cell.textContent=label;header.appendChild(cell)});box.appendChild(header);
@@ -189,11 +178,26 @@ const verifiedModels={
  'i20':{id:'e76568956b61477ea7095441923dd251',credit:'9810264190 · CC BY'},
  'Verna':{id:'132840063af24357900df22baeefe5fb',credit:'Maroi Mister Let Me Think Official 3D Studio · CC BY'}
 };
-const officialFeatures={"Creta":["Choice of 1.5L petrol, 1.5L diesel and 1.5L turbo-petrol engines","Panoramic sunroof and dual-zone climate control on selected variants","10.25-inch infotainment/navigation and digital cluster on selected variants","Traction modes and paddle shifters on selected variants"],"Aura":["9-inch touchscreen infotainment with wireless Android Auto and Apple CarPlay","Rear AC vents and practical cabin storage","Multiple safety systems; equipment varies by variant"],"Grand i10 Nios":["Hy-CNG Duo dual-cylinder option","Dashcam and black interior with red inserts on VIBE edition","Touchscreen infotainment and connected features vary by variant"],"Venue":["Dual 12.3-inch panoramic displays on select trims","Wireless Android Auto and Apple CarPlay","SmartSense Level 2 ADAS on select trims"],"Bayon":["Compact crossover styling","Model-specific India-market equipment not confirmed; check local availability"],"Alcazar":["6- and 7-seat layouts with 1.5L turbo-petrol or 1.5L diesel engines","Second-row captain seats on 6-seater layout","Dual 10.25-inch displays and panoramic sunroof on select variants","SmartSense Level 2 ADAS and surround-view monitor on select variants"],"i20":["26.03 cm HD touchscreen infotainment and navigation","Wireless charging and ambient lighting on select variants","Smart electric sunroof and dashcam on select variants"],"Exter":["1.2L Kappa petrol engine with 5-speed manual or Smart Auto AMT","Factory-fitted CNG option with Hy-CNG Duo","6 airbags, ESC, VSM, hill-start assist and dual-camera dashcam","Smart electric sunroof, Bluelink and wireless smartphone charging on select trims"],"Verna":["Dual 10.25-inch integrated displays","7 airbags and surround-view monitor on select variants","Bose 8-speaker audio and 8-way electric driver seat on select variants"]};
+const officialFeatures={
+'Bayon':['1.5L MPi petrol engine','6-speed manual and iVT options','Hyundai SmartSense and connected features vary by trim'],
+'Exter':['1.2L Kappa petrol and factory CNG options','5-speed manual / Smart Auto AMT','6 airbags and safety technology; equipment varies by trim'],
+'Venue':['1.2L petrol, 1.0L turbo GDi petrol and 1.5L diesel options','Manual, automatic and DCT choices','Dual-screen infotainment and SmartSense features on selected trims'],
+'Venue N Line':['1.0L turbo GDi petrol','Manual and DCT options','N Line sport styling and interior details'],
+'Creta':['1.5L MPi petrol, 1.5L turbo GDi petrol and 1.5L diesel','Manual, IVT and DCT options','Panoramic sunroof, dual-zone climate control and connected tech on selected trims'],
+'Alcazar':['1.5L turbo GDi petrol and 1.5L diesel','6- and 7-seat layouts','Second-row captain seats on 6-seater; equipment varies by trim'],
+'Creta N Line':['1.5L turbo GDi petrol','6-speed manual / 7-speed DCT','N Line design and sport-focused cabin details'],
+'Verna':['1.5L MPi petrol and 1.5L turbo GDi petrol','Manual, IVT and DCT options','Dual integrated displays and advanced safety features on selected trims'],
+'Aura':['1.2L petrol and factory CNG options','Manual / Smart Auto AMT','Rear AC vents and infotainment features vary by trim'],
+'Grand i10 Nios':['1.2L petrol and factory CNG options','Manual / Smart Auto AMT','Hy-CNG Duo and touchscreen features vary by trim'],
+'i20':['1.2L Kappa petrol','5-speed manual / IVT','Touchscreen infotainment, connected features and sunroof on selected trims'],
+'i20 N Line':['1.0L turbo GDi petrol','6-speed manual / 7DCT','N Line sport styling and performance-focused details'],
+'IONIQ 5':['All-electric permanent magnet synchronous motor','Single-speed reduction gear','Electric vehicle; battery and range details should be confirmed from current brochure'],
+'Creta Electric':['All-electric IPM synchronous motor','Single-speed reduction gear','Electric SUV; battery, range and charging equipment vary by version']
+};
 const content={
-exterior:name=>['Body style: '+details[name].type,'Community reference model shown where available. Model year/trim may differ.','Explore official model details for current India-market variants.'],
+exterior:name=>['Body style: '+details[name].type,'Current starting price: '+details[name].price,'Community reference model shown where available. Model year/trim may differ.','Explore official model details for current India-market variants.'],
 interior:name=>['Seating capacity: '+details[name].seats+' seats','Open Hyundai’s official model-specific 360° cabin experience.','Rotate and zoom the cabin on Hyundai’s official page; equipment may vary by variant.'],
-features:name=>['Body type: '+details[name].type,'Fuel options: '+details[name].fuel,'Transmission options: '+details[name].transmission,'Seating capacity: '+details[name].seats+' seats',...officialFeatures[name],'Features vary by variant. Confirm exact equipment in the official Hyundai brochure.']
+features:name=>['Body type: '+details[name].type,'Engine / motor: '+details[name].engine,'Starting price: '+details[name].price,'Fuel options: '+details[name].fuel,'Transmission options: '+details[name].transmission,'Seating capacity: '+details[name].seats+' seats',...officialFeatures[name],'Features vary by variant. Confirm exact equipment in the official Hyundai brochure.']
 };
 function renderTab(tab){
  const name=select.value;
