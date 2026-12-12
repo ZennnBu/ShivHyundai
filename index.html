@@ -146,9 +146,9 @@ const siteHeader=document.querySelector('.top');
 window.addEventListener('scroll',()=>siteHeader.classList.toggle('scrolled',window.scrollY>12),{passive:true});
 
 const details={
-'Bayon':{type:'SUV',fuel:'Petrol',engine:'1.5L MPi petrol · 115 PS · 143.8 Nm',transmission:'6-speed manual / iVT',seats:'5',price:'₹9.99–18.14 lakh*',slug:'bayon',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-bayon.png'},
-'Exter':{type:'SUV',fuel:'Petrol / CNG',engine:'1.2L Kappa petrol / dual-cylinder CNG',transmission:'5-speed manual / Smart Auto AMT',seats:'5',price:'₹5.80–9.41 lakh*',slug:'exter',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/homemodel-exter.png'},
-'Venue':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.2L Kappa petrol / 1.0L turbo GDi / 1.5L U2 CRDi diesel',transmission:'Manual / AT / DCT',seats:'5',price:'₹7.99–15.82 lakh*',slug:'venue',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-venue.png'},
+'Bayon':{type:'SUV',fuel:'Petrol',engine:'1.5L MPi petrol · 115 PS · 143.8 Nm',transmission:'6-speed manual / iVT',seats:'5',price:'₹9.99–18.14 lakh*',slug:'bayon',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/exterior/exterior-banner.jpg'},
+'Exter':{type:'SUV',fuel:'Petrol / CNG',engine:'1.2L Kappa petrol / dual-cylinder CNG',transmission:'5-speed manual / Smart Auto AMT',seats:'5',price:'₹5.80–9.41 lakh*',slug:'exter',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/exter_thumbnail.png'},
+'Venue':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.2L Kappa petrol / 1.0L turbo GDi / 1.5L U2 CRDi diesel',transmission:'Manual / AT / DCT',seats:'5',price:'₹7.99–15.82 lakh*',slug:'venue',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue/venue-inner-kv-banner.jpg'},
 'Venue N Line':{type:'SUV',fuel:'Petrol',engine:'1.0L turbo GDi petrol',transmission:'6-speed manual / 7-speed DCT',seats:'5',price:'₹10.66–15.66 lakh*',slug:'venue-n-line',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-venue-nline.png'},
 'Creta':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.5L MPi petrol / 1.5L turbo GDi petrol / 1.5L U2 CRDi diesel',transmission:'6MT / IVT / 7DCT / AT (by engine)',seats:'5',price:'₹10.90–20.11 lakh*',slug:'creta',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta.png'},
 'Alcazar':{type:'SUV',fuel:'Petrol / Diesel',engine:'1.5L turbo GDi petrol / 1.5L U2 CRDi diesel',transmission:'6MT / 7DCT / 6AT',seats:'6 / 7',price:'₹14.50–21.24 lakh*',slug:'alcazar',image:'https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-alcazar.png'},
@@ -169,7 +169,7 @@ cars.forEach(name=>{
  const card=document.createElement('article');card.className='car';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label','Explore '+name);
  const image=document.createElement('img');image.className='carImage';image.src=details[name].image;image.alt='Hyundai '+name+' official model image';image.loading='lazy';image.onerror=()=>{image.style.display='none';};
  const h=document.createElement('h3');h.textContent=name;
- const view=document.createElement('span');view.style='display:inline-block;margin:0 16px 8px;padding:4px 8px;border-radius:2px;background:#f0e5da;color:#79543D;font-size:10px;font-weight:700';view.textContent='CURRENT INDIA LINE-UP';
+ const view=document.createElement('span');view.style='display:inline-block;margin:0 16px 8px;padding:4px 8px;border-radius:2px;background:#f0e5da;color:#79543D;font-size:10px;font-weight:700';view.textContent=name==='Bayon'?'NEW INDIA LAUNCH · 2026':name==='Exter'?'2026 MODEL REFRESH':name==='Venue'?'ALL-NEW VENUE · KNIGHT EDITION':name==='IONIQ 5'?'2026 EV UPDATE':'CURRENT INDIA LINE-UP';
  const meta=document.createElement('p');meta.style='padding:0 16px 6px;margin:0;color:#806b5a;font-size:12px';meta.textContent=details[name].type+' · '+details[name].fuel+' · '+details[name].seats+' seats';
  const engine=document.createElement('p');engine.style='padding:0 16px 7px;margin:0;color:#806b5a;font-size:11px;line-height:1.5';engine.textContent=details[name].engine+' · '+details[name].transmission;
  const price=document.createElement('p');price.style='padding:0 16px 16px;margin:0;color:#68432c;font-family:Cousine,monospace;font-weight:700;font-size:12px';price.textContent='FROM '+details[name].price;
@@ -210,8 +210,8 @@ const officialFeatures={
 'Exter':['NEW EXTER · LAUNCHED MARCH 2026','25+ enhancements across design, technology, comfort and safety','1.2L Kappa petrol / dual-cylinder CNG','Wireless Android Auto and Apple CarPlay; dashcam on selected variants','Navy & Grey cabin, 3D carbon-pattern dashboard and D-cut steering','45+ advanced safety features; equipment varies by trim'],
 'Venue':['ALL-NEW VENUE GENERATION · 2026 range','3,995 × 1,800 × 1,665 mm; 2,520 mm wheelbase','1.2L Kappa petrol / 1.0L turbo GDi petrol / 1.5L U2 CRDi diesel','HX variant range includes Knight editions','Dual 12.3-inch curved displays and updated cabin design','Venue Knight: blacked-out exterior, brass-accented cabin and red brake calipers'],
 'Venue N Line':['1.0L turbo GDi petrol','Manual and DCT options','N Line sport styling and interior details'],
-'Creta':['1.5L MPi petrol, 1.5L turbo GDi petrol and 1.5L diesel','Manual, IVT and DCT options','Panoramic sunroof, dual-zone climate control and connected tech on selected trims'],
-'Alcazar':['1.5L turbo GDi petrol and 1.5L diesel','6- and 7-seat layouts','Second-row captain seats on 6-seater; equipment varies by trim'],
+'Creta':['1.5L MPi petrol, 1.5L turbo GDi petrol and 1.5L diesel','Manual, IVT and DCT options','Lounge Edition listed with rear-seat entertainment and exclusive cabin styling','Panoramic sunroof, dual-zone climate control and connected tech on selected trims'],
+'Alcazar':['1.5L turbo GDi petrol and 1.5L diesel','6- and 7-seat layouts','Lounge Edition includes a five-seat lounge-style configuration','Second-row captain seats on 6-seater; equipment varies by trim'],
 'Creta N Line':['1.5L turbo GDi petrol','6-speed manual / 7-speed DCT','N Line design and sport-focused cabin details'],
 'Verna':['1.5L MPi petrol and 1.5L turbo GDi petrol','Manual, IVT and DCT options','Dual integrated displays and advanced safety features on selected trims'],
 'Aura':['1.2L petrol and factory CNG options','Manual / Smart Auto AMT','Rear AC vents and infotainment features vary by trim'],
