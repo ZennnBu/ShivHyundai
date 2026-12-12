@@ -10,49 +10,59 @@
 </style></head>
 <body>
 <header class="top"><nav class="nav"><a class="brand" href="#">SHIV HYUNDAI<small>YOUR JOURNEY. OUR PASSION.</small></a><div class="links"><a href="#home">Home</a><a href="#cars">Our Cars</a><a href="#experience">3D Experience</a><a href="#team">Our Team</a><a href="#contact">Contact</a></div></nav></header>
-<main id="home"><section class="hero"><div class="heroText"><div class="eyebrow">WELCOME TO</div><h1>SHIV<br>HYUNDAI</h1><div class="tag">Your Journey. Our Passion.</div><p class="sub">Discover the Hyundai range and experience thoughtful service, comfort and innovation.</p><a class="btn" href="#cars">Explore Our Cars&nbsp; →</a><div><span class="address">⌖ &nbsp;MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004</span></div></div></section>
+<main id="home"><section class="hero"><div class="heroText"><div class="eyebrow">WELCOME TO</div><h1>SHIV<br>HYUNDAI</h1><div class="tag">Your Journey. Our Passion.</div><p class="sub">Discover the Hyundai range and experience thoughtful service, comfort and innovation.</p><a class="btn" href="#cars">Explore Our Cars&nbsp; →</a><div><a class="address" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">⌖ &nbsp;MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Get Directions ↗</a></div></div></section>
 <section class="section" id="cars"><h2 class="heading">EXPLORE OUR CARS</h2><p class="lead">Find the Hyundai that fits your journey</p><div class="cars" id="carGrid"></div>
-<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">3D model credit: 2020 Hyundai Grand i10 NIOS by Shreyansh Chaurasia, CC Attribution. Other model-specific 3D assets are pending verification and permission.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
+<div class="viewer" id="experience"><div class="viewerVisual" id="viewerStage"><div id="viewerFallback" style="min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326"><div><div style="font-size:46px">🚘</div><strong id="modelStatus">Choose a car to explore</strong><p style="font-size:13px;line-height:1.6">Interactive 3D models are being added model-by-model. No fake 3D preview is shown.</p></div></div></div><div class="viewerInfo"><div class="eyebrow">EXPLORE THE RANGE</div><h3>Car Experience</h3><label for="carSelect">Choose a car</label><select class="select" id="carSelect"></select><div class="tabs"><button class="tab active" data-tab="exterior">Exterior</button><button class="tab" data-tab="interior">Interior</button><button class="tab" data-tab="features">Features</button></div><div id="tabContent"><div class="feature">Exterior design overview</div><div class="feature">360° model viewer assets will be connected here</div><div class="feature">Select another car to explore the range</div></div><p class="muted">3D exterior and interior models are being added only after the exact vehicle model and usage permission are verified. This preview will not show unrelated models as if they were the selected car.</p><a class="btn" style="margin-top:8px" href="https://www.hyundai.com/in/en/click-to-buy/request-a-brochure" target="_blank" rel="noopener">Official Hyundai Brochures ↗</a></div></div>
 <div class="team" id="team"><h2 class="heading">MEET OUR TEAM</h2><div class="teamGrid"><div><div class="ceoPhoto" style="display:grid;place-items:center;text-align:center;padding:16px;color:#79543D;font-weight:700">CEO PHOTO<br>TO BE ADDED</div><h3 style="font-size:clamp(30px,5vw,48px);margin:14px 0 4px">Raxit Bhimajiyani</h3><p class="muted">CEO</p></div><div class="names"><span class="name">Munaf Mogal</span><span class="name">Kaushik Rathor</span></div></div></div></section></main>
-<footer class="footer" id="contact"><strong>SHIV HYUNDAI</strong><p>Your Journey. Our Passion.</p><span class="muted">MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004</span></footer>
+<footer class="footer" id="contact"><strong>SHIV HYUNDAI</strong><p>Your Journey. Our Passion.</p><a class="muted" style="color:#f5dfca;text-decoration:underline" href="https://www.google.com/maps/search/?api=1&query=MALAVIYA+COLLEGE%2C+SHIV+NAGAR%2C+STREET+NO.1%2C+Gondal+Rd%2C+near+P.D%2C+Rajkot%2C+Gujarat+360004" target="_blank" rel="noopener">MALAVIYA COLLEGE, SHIV NAGAR, STREET NO.1, Gondal Rd, near P.D, Rajkot, Gujarat 360004 · Open Map ↗</a></footer>
 <script>
 const cars=['Creta','Aura','Grand i10 Nios','Venue','Bayon','Alcazar','i20','Exter','Verna'];
+const details={
+'Creta':{type:'SUV',fuel:'Petrol / Diesel',transmission:'Manual / Automatic / IVT / DCT',seats:'5'},
+'Aura':{type:'Sedan',fuel:'Petrol / CNG',transmission:'Manual / Automatic',seats:'5'},
+'Grand i10 Nios':{type:'Hatchback',fuel:'Petrol / CNG',transmission:'Manual / Automatic',seats:'5'},
+'Venue':{type:'SUV',fuel:'Petrol / Diesel',transmission:'Manual / Automatic / DCT',seats:'5'},
+'Bayon':{type:'SUV',fuel:'Petrol',transmission:'Manual / IVT',seats:'5'},
+'Alcazar':{type:'SUV',fuel:'Petrol / Diesel',transmission:'Manual / Automatic / DCT',seats:'6 / 7'},
+'i20':{type:'Hatchback',fuel:'Petrol',transmission:'Manual / IVT',seats:'5'},
+'Exter':{type:'SUV',fuel:'Petrol / CNG',transmission:'Manual / Automatic',seats:'5'},
+'Verna':{type:'Sedan',fuel:'Petrol',transmission:'Manual / DCT / IVT',seats:'5'}
+};
 const grid=document.getElementById('carGrid'),select=document.getElementById('carSelect');
 cars.forEach(name=>{
- const card=document.createElement('article');card.className='car';
+ const card=document.createElement('article');card.className='car';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label','Explore '+name);
  const placeholder=document.createElement('div');placeholder.style='height:125px;display:grid;place-items:center;background:linear-gradient(135deg,#eee3d8,#d9c4b1);color:#79543D;font-size:25px;font-weight:800';placeholder.textContent='SHIV HYUNDAI';
  const h=document.createElement('h3');h.textContent=name;
- card.append(placeholder,h);grid.appendChild(card);
+ const meta=document.createElement('p');meta.style='padding:0 16px 14px;margin:0;color:#806b5a;font-size:12px';meta.textContent=details[name].type;
+ card.append(placeholder,h,meta);card.addEventListener('click',()=>{select.value=name;showCar();document.getElementById('experience').scrollIntoView({behavior:'smooth'})});card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select.value=name;showCar()}});
+ grid.appendChild(card);
  const opt=document.createElement('option');opt.value=name;opt.textContent=name;select.appendChild(opt);
 });
+const stage=document.getElementById('viewerStage');
 const content={
-exterior:['Exterior design and body styling','Explore available paint colours at the showroom','360° model view appears when a verified model is available'],
-interior:['Cabin and dashboard overview','Seats, controls and infotainment layout','Interior model view appears when a verified asset is available'],
-features:['Safety, comfort and technology highlights','Check exact variant-wise equipment in the official brochure','Ask the Shiv Hyundai team to confirm current variant availability']
+exterior: name=>['Body style: '+details[name].type,'Explore the selected model at Shiv Hyundai showroom','Exact exterior 360° viewer pending verified model asset'],
+interior: name=>['Explore cabin layout and dashboard','Check seating and infotainment by selected variant','Exact interior 3D viewer pending verified model asset'],
+features: name=>['Fuel options: '+details[name].fuel,'Transmission options: '+details[name].transmission,'Seating capacity: '+details[name].seats+' seats','Features vary by variant. Confirm exact equipment in the official brochure.']
 };
 function renderTab(tab){
+ const name=select.value;
  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
  const box=document.getElementById('tabContent');box.innerHTML='';
- content[tab].forEach(line=>{const div=document.createElement('div');div.className='feature';div.textContent=line;box.appendChild(div)});
+ content[tab](name).forEach(line=>{const div=document.createElement('div');div.className='feature';div.textContent=line;box.appendChild(div)});
+ if(tab==='features'){
+  const link=document.createElement('a');link.className='btn';link.style='margin-top:12px';link.href='https://www.hyundai.com/in/en/click-to-buy/request-a-brochure';link.target='_blank';link.rel='noopener';link.textContent='View Official '+name+' Brochure ↗';box.appendChild(link);
+ }
 }
 function showCar(){
- const name=select.value,stage=document.getElementById('viewerStage');
+ const name=select.value;
  document.querySelector('.viewerInfo h3').textContent=name+' Experience';
  stage.innerHTML='';
- if(name==='Grand i10 Nios'){
-  const frame=document.createElement('iframe');
-  frame.title='Interactive 3D model of Hyundai Grand i10 NIOS';
-  frame.src='https://sketchfab.com/models/d6edc956ab774c30a9418bb994136cfa/embed?autostart=1&ui_theme=light';
-  frame.allow='autoplay; fullscreen; xr-spatial-tracking';
-  frame.allowFullscreen=true;
-  frame.style='width:100%;height:100%;min-height:310px;border:0;border-radius:18px';
-  stage.appendChild(frame);
-  document.getElementById('modelStatus')?.remove();
- } else {
-  const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';
-  wrap.innerHTML='<div><div style="font-size:46px">🚘</div><strong>3D model coming for '+name+'</strong><p style="font-size:13px;line-height:1.6">This car is in the catalogue. Its exact interactive exterior/interior model will be added after a suitable licensed asset is verified.</p></div>';
-  stage.appendChild(wrap);
- }
+ const wrap=document.createElement('div');wrap.style='min-height:310px;display:grid;place-items:center;text-align:center;padding:24px;color:#493326';
+ const inner=document.createElement('div');
+ const icon=document.createElement('div');icon.style='font-size:46px';icon.textContent='🚘';
+ const title=document.createElement('strong');title.textContent=name+' · '+details[name].type;
+ const p=document.createElement('p');p.style='font-size:13px;line-height:1.6';p.textContent='Verified interactive 3D exterior/interior model is not yet connected for this vehicle. Browse official brochure and variant details below.';
+ inner.append(icon,title,p);wrap.append(inner);stage.append(wrap);
  renderTab('exterior');
 }
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>renderTab(b.dataset.tab)));
